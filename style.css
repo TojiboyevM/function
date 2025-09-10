@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+
+body.light {
+  background: #d3c1ad;
+  color: #111;
+}
+
+body.dark {
+  background: #111;
+  color: #eee;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+}
+
+header .logo {
+  font-weight: bold;
+}
+
+header nav a {
+  margin: 0 1rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+header .theme-toggle button {
+  margin-left: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+#lightBtn {
+  background: orange;
+  color: #000;
+}
+
+#darkBtn {
+  background: black;
+  color: white;
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3rem;
+}
+
+main .content {
+  max-width: 40%;
+}
+
+main .content h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+main .content p {
+  margin-bottom: 1.5rem;
+  color: #444;
+}
+
+body.dark main .content p {
+  color: #ccc;
+}
+
+.more {
+  padding: 0.8rem 1.5rem;
+  background: orange;
+  color: black;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+main .image img {
+  max-width: 1500px;
+  width: 100%;
+  border-radius: 10px;
+}
+
